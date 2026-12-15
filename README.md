@@ -6,7 +6,7 @@ A Python-based sensor-processing and geospatial analysis pipeline developed to s
 
 This project processes decoded Velograph cycling recordings to identify candidate vehicle-passing events using paired LiDAR sensors, align events with GPS observations, and associate them with OpenStreetMap road infrastructure.
 
-Developed as a university research project under the supervision of Jamie Mackenzie.
+Developed as a university research project under the supervision of Jamie Mackenzie. For more information, see: https://velograph.app/
 
 The Velograph hardware and binary-file decoder existed prior to this project. My contribution begins at the decoded recording stage.
 
